@@ -7972,7 +7972,7 @@ setOn(on); setInterval(()=>{ if(on&&!ov) mkOv(); if(ov&&on){ let yw=0; try{ yw=w
     var i=ids.indexOf(me);
     if(i<0)i=0;
     var n=ids[(i+dir+ids.length)%ids.length];
-    var url=location.protocol+"//"+location.host+"/"+n+".html?c="+ids.join(",");
+    var url=n+".html?c="+ids.join(",");
     if(n===ids[0])url+="#hub";
     return url;
   }
